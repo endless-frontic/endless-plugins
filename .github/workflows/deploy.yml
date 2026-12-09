@@ -1,0 +1,83 @@
+# Validate and deploy the Endless plugin market index (format 1) to GitHub Pages.
+#
+# Repository layout (the endless-plugins repository):
+#   market-index.json
+#   scripts/market-index.meta.json
+#   scripts/build-market-index.mjs
+#   scripts/validate-release.mjs
+#   .github/workflows/deploy.yml
+#
+# The source of truth is release/publish/ in the release workspace; this repository
+# is the deployment target. Enable Pages once with Source = GitHub Actions.
+#
+# The canonical URL this workflow serves is:
+#   https://<org>.github.io/endless-plugins/market-index.json
+# DSH refuses index URLs with a redirect, query, or fragment, so link users at
+# the file URL, never at the repository root.
+name: Deploy market index
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - market-index.json
+      - scripts/**
+      - .github/workflows/deploy.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    name: Validate index
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Index is up to date with its metadata
+        run: node scripts/build-market-index.mjs --check --quiet --allow-missing
+
+      - name: Validate format-1 index (strict placeholders)
+        run: node scripts/validate-release.mjs --publish-only --strict-placeholders
+
+  deploy:
+    name: Deploy to Pages
+    needs: validate
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Assemble the Pages site
+        run: |
+          mkdir -p site
+          cp market-index.json site/market-index.json
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

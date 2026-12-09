@@ -1,11 +1,44 @@
-﻿# Endless plugins market index
+# Endless plugins for DeepSeek Harness
 
-Canonical URL: https://libertywing.github.io/endless-plugins/market-index.json
+Shared distribution and documentation repository for the Endless plugin family.
 
-DSH plugin market index (format 1) for the Endless plugins. It is deployed by
-GitHub Actions to GitHub Pages; the workflow validates the index before deploying.
-The source of truth is the release workspace's `release/publish/` directory
-(`market-index.json` + `scripts/`); copy those files here for each release.
+| Surface | Location |
+|---|---|
+| **Market index (DSH, format 1)** | `market-index.json` → canonical URL **https://libertywing.github.io/endless-plugins/market-index.json** |
+| **Technical reports / design notes** | [`reports/`](reports/) |
+| **Endless Memory source** | https://github.com/libertywing/endless-memory |
+| **Endless Math-Physics source** | https://github.com/libertywing/endless-math-physics |
 
-DSH refuses index URLs with a redirect, query, or fragment, so link users at the
-canonical file URL above, never at the repository root.
+The market index is deployed to GitHub Pages by
+[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), which validates the
+index before deploying. DSH refuses index URLs with a redirect, query, or fragment,
+so always link users at the canonical file URL above, never at the repository root.
+
+The source of truth for the index is the release workspace's `release/publish/`
+directory (`market-index.json` + `scripts/`); copy those files here for each release.
+
+## Install with DSH
+
+1. Enable the optional **Plugin market** bundle
+   (`@deepseek-ai/dsh-experimental-plugin-market-bundle`) in the Plugins page.
+2. Open **Plugins → Discover**, add the index URL above, and search for
+   **Endless Memory** or **Endless Math-Physics**.
+3. Install the bundle and enable its switch (the skill bundle defaults to off).
+
+Direct install without the index:
+
+```sh
+dsh plugin --profile web add endless-memory@0.2.0
+dsh plugin --profile web add endless-math-physics@0.4.0
+```
+
+## Reports
+
+- [Technical reports index](reports/README.md)
+- [Report template](reports/TEMPLATE.md)
+
+## License
+
+The market index metadata and this repository's reports are released under the
+terms stated in each plugin's repository (MIT for original code and documentation,
+with third-party notices kept in the plugin packages).

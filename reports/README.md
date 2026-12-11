@@ -10,6 +10,7 @@ maintainer/reviewer checking the design, privacy boundary, and limitations.
 | `memory-session-context-manager.md` | Endless Memory: session-scoped context management vs cross-session memory plugins; reversible pruning, archives, repair | planned — week 1 |
 | `math-physics-skill-library.md` | Endless Math-Physics: 34 authored skills, router, usage audit, human-approved evolution, external pack bridge | planned — week 2 |
 | `dsh-plugin-market-notes.md` | DSH market index format 1 and publishing notes learned while releasing these plugins | optional |
+| [`standalone-20261211.md`](standalone-20261211.md) | Provenance record for the Dec 7–11 standalone benchmark freeze: archive hashes, freeze tag/commit, public-package mapping and differences | published |
 
 Rules for reports in this repository:
 

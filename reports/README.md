@@ -11,6 +11,7 @@ maintainer/reviewer checking the design, privacy boundary, and limitations.
 | `math-physics-skill-library.md` | Endless Math-Physics: 34 authored skills, router, usage audit, human-approved evolution, external pack bridge | planned — week 2 |
 | `dsh-plugin-market-notes.md` | DSH market index format 1 and publishing notes learned while releasing these plugins | optional |
 | [`standalone-20261211.md`](standalone-20261211.md) | Provenance record for the Dec 7–11 standalone benchmark freeze: archive hashes, freeze tag/commit, public-package mapping and differences | published |
+| [`context-manager-and-skill-router.md`](context-manager-and-skill-router.md) | User-facing excerpt of the December 2026 technical report: what Context Manager and Math-Physics Skills do, measured scores/cost, and caveats | published |
 
 Rules for reports in this repository:
 

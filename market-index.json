@@ -36,8 +36,8 @@
     {
       "name": "endless-memory",
       "title": {
-        "en": "Endless Memory",
-        "zh": "Endless 记忆"
+        "en": "Context Manager",
+        "zh": "Context Manager"
       },
       "description": {
         "en": "Session-scoped long-horizon memory for DSH: editable Markdown notes, background curator and adviser passes, and reversible context pruning with recoverable archives.",
@@ -69,6 +69,16 @@
       },
       "versions": [
         {
+          "version": "0.2.1",
+          "publishTimestamp": 1797086313,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.3"
+          }
+        },
+        {
           "version": "0.2.0",
           "publishTimestamp": 1796831197,
           "source": {
@@ -83,8 +93,8 @@
     {
       "name": "endless-math-physics",
       "title": {
-        "en": "Endless Math-Physics",
-        "zh": "Endless 数理技能"
+        "en": "Math-Physics Skills",
+        "zh": "数理技能"
       },
       "description": {
         "en": "34 authored math, physics, Lean, and research skills for DSH: router injection, usage audit, human-approved evolution proposals, and an optional read-only bridge for an externally installed math/physics skill pack.",
@@ -119,6 +129,16 @@
         ]
       },
       "versions": [
+        {
+          "version": "0.4.1",
+          "publishTimestamp": 1797086388,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.3"
+          }
+        },
         {
           "version": "0.4.0",
           "publishTimestamp": 1796831325,

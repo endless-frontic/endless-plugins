@@ -6,8 +6,8 @@ Shared distribution and documentation repository for the Endless plugin family.
 |---|---|
 | **Market index (DSH, format 1)** | `market-index.json` → canonical URL **https://libertywing.github.io/endless-plugins/market-index.json** |
 | **Technical reports / design notes** | [`reports/`](reports/) |
-| **Endless Memory source** | https://github.com/libertywing/endless-memory |
-| **Endless Math-Physics source** | https://github.com/libertywing/endless-math-physics |
+| **Endless Context Manager source** | https://github.com/libertywing/endless-memory |
+| **Skill Router source** | https://github.com/libertywing/endless-math-physics |
 
 The market index is deployed to GitHub Pages by
 [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), which validates the
@@ -22,14 +22,14 @@ directory (`market-index.json` + `scripts/`); copy those files here for each rel
 1. Enable the optional **Plugin market** bundle
    (`@deepseek-ai/dsh-experimental-plugin-market-bundle`) in the Plugins page.
 2. Open **Plugins → Discover**, add the index URL above, and search for
-   **Context Manager** or **Math-Physics Skills / 数理技能**.
+   **Endless Context Manager** or **Skill Router**.
 3. Install the bundle and enable its switch (the skill bundle defaults to off).
 
 Direct install without the index:
 
 ```sh
-dsh plugin --profile web add endless-memory@0.2.1
-dsh plugin --profile web add endless-math-physics@0.4.1
+dsh plugin --profile web add endless-memory@0.2.2
+dsh plugin --profile web add endless-math-physics@0.4.2
 ```
 
 Full instructions, including copy-paste guidance for DSH agents:
@@ -40,7 +40,7 @@ Full instructions, including copy-paste guidance for DSH agents:
 - [Technical reports index](reports/README.md)
 - [Report template](reports/TEMPLATE.md)
 - [Installing and enabling in DSH](reports/installing-in-dsh.md) — human steps and an agent prompt
-- [Context Manager and Math-Physics Skills: function and measured effects](reports/context-manager-and-skill-router.md)
+- [Endless Context Manager and Skill Router: function and measured effects](reports/context-manager-and-skill-router.md)
 
 ## License
 

@@ -1,5 +1,7 @@
 # Technical reports
 
+English | [中文](README.zh.md)
+
 Design notes, benchmarks, and technical reports for the Endless plugins. Reports
 are written for two readers: a DSH user deciding whether to install a plugin, and a
 maintainer/reviewer checking the design, privacy boundary, and limitations.

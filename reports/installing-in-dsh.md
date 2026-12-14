@@ -1,5 +1,7 @@
 # Installing and enabling the Endless plugins in DSH
 
+English | [中文](installing-in-dsh.zh.md)
+
 Both plugins are DSH bundles published on npm and listed in the Endless market index. They require
 DSH `0.2.1-rc.5` or later in the `0.2` line and Node.js `24.9+`.
 

@@ -1,5 +1,7 @@
 # Endless plugins for DeepSeek Harness
 
+English | [中文](README.zh.md)
+
 Shared distribution and documentation repository for the Endless plugin family.
 
 | Surface | Location |

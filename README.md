@@ -39,6 +39,7 @@ Full instructions, including copy-paste guidance for DSH agents:
 
 ## Reports
 
+- [Full technical report (PDF)](technical-report/endless-context-manager-skill-router-2026-12.pdf)
 - [Technical reports index](reports/README.md)
 - [Report template](reports/TEMPLATE.md)
 - [Installing and enabling in DSH](reports/installing-in-dsh.md) — human steps and an agent prompt

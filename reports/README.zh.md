@@ -15,6 +15,8 @@ DSH 用户，以及检查设计、隐私边界和局限性的维护者/评审者
 | [`context-manager-and-skill-router.md`](context-manager-and-skill-router.md) | 2026 年 12 月技术报告面向用户的节选：Endless Context Manager 与 Skill Router 的功能、实测得分/成本及注意事项 | 已发布 |
 | [`installing-in-dsh.md`](installing-in-dsh.md) | 面向用户的安装/启用指南，以及供 DSH agent 复制粘贴、用于安装并启用两个插件的提示词 | 已发布 |
 
+完整技术报告：[PDF](../technical-report/endless-context-manager-skill-router-2026-12.pdf)。
+
 本仓库的报告规则：
 
 - 注明已测试的 DSH 运行时版本，并链接到确切的包版本。

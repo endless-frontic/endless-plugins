@@ -38,6 +38,7 @@ dsh plugin --profile web add endless-math-physics@0.4.2
 
 ## 报告
 
+- [完整技术报告（PDF）](technical-report/endless-context-manager-skill-router-2026-12.pdf)
 - [技术报告索引](reports/README.md)
 - [报告模板](reports/TEMPLATE.md)
 - [在 DSH 中安装并启用](reports/installing-in-dsh.md) —— 面向用户的步骤和一段 agent 提示词

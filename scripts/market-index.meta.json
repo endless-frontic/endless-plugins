@@ -34,14 +34,16 @@
       }
     }
   },
-  "defaultPublishTimestamp": 1797228221,
+  "defaultPublishTimestamp": 1797248515,
   "publishTimestamps": {
     "endless-memory@0.2.0": 1796831197,
     "endless-math-physics@0.4.0": 1796831325,
     "endless-memory@0.2.1": 1797086313,
     "endless-math-physics@0.4.1": 1797086388,
     "endless-memory@0.2.2": 1797228148,
-    "endless-math-physics@0.4.2": 1797228221
+    "endless-math-physics@0.4.2": 1797228221,
+    "endless-memory@0.2.3": 1797248515,
+    "endless-math-physics@0.4.3": 1797248466
   },
   "unlistedVersions": {},
   "plugins": [
@@ -52,8 +54,8 @@
         "zh": "Endless Context Manager"
       },
       "description": {
-        "en": "Session-scoped long-horizon memory for DSH: editable Markdown notes, background curator and adviser passes, and reversible context pruning with recoverable archives.",
-        "zh": "DSH 会话级长程记忆：可编辑的 Markdown notes、后台 curator/adviser 整理，以及可恢复的上下文剪枝（归档保留被剪枝原文）。"
+        "en": "Session-scoped long-horizon memory for DSH: editable Markdown notes, background curator and adviser passes, reversible context pruning with recoverable archives, and optional frozen evaluation profiles selected with ENDLESS_PROFILE/ENDLESS_SUITE.",
+        "zh": "DSH 会话级长程记忆：可编辑的 Markdown notes、后台 curator/adviser 整理、可恢复的上下文剪枝（归档保留被剪枝原文），以及通过 ENDLESS_PROFILE/ENDLESS_SUITE 选择的冻结评测配置。"
       },
       "author": "Endless",
       "homepage": "https://github.com/endless-frontic/endless-memory#readme",
@@ -85,8 +87,8 @@
         "zh": "Skill Router"
       },
       "description": {
-        "en": "34 authored math, physics, Lean, and research skills for DSH: router injection, usage audit, human-approved evolution proposals, and an optional read-only bridge for an externally installed math/physics skill pack.",
-        "zh": "为 DSH 提供 34 个原创数学、物理、Lean 与科研技能：路由器注入、使用审计、需人工确认的进化提案，并可选只读接入用户自行安装的数学/物理技能包。"
+        "en": "34 authored math, physics, Lean, and research skills for DSH: router injection, usage audit, human-approved evolution proposals, an optional read-only bridge for an externally installed math/physics skill pack, and optional frozen V12 evaluation profiles selected with ENDLESS_PROFILE/ENDLESS_SUITE.",
+        "zh": "为 DSH 提供 34 个原创数学、物理、Lean 与科研技能：路由器注入、使用审计、需人工确认的进化提案、可选只读接入用户自行安装的数学/物理技能包，以及通过 ENDLESS_PROFILE/ENDLESS_SUITE 选择的冻结 V12 评测配置。"
       },
       "author": "Endless",
       "homepage": "https://github.com/endless-frontic/endless-math-physics#readme",

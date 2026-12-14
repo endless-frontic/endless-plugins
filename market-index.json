@@ -40,8 +40,8 @@
         "zh": "Endless Context Manager"
       },
       "description": {
-        "en": "Session-scoped long-horizon memory for DSH: editable Markdown notes, background curator and adviser passes, and reversible context pruning with recoverable archives.",
-        "zh": "DSH 会话级长程记忆：可编辑的 Markdown notes、后台 curator/adviser 整理，以及可恢复的上下文剪枝（归档保留被剪枝原文）。"
+        "en": "Session-scoped long-horizon memory for DSH: editable Markdown notes, background curator and adviser passes, reversible context pruning with recoverable archives, and optional frozen evaluation profiles selected with ENDLESS_PROFILE/ENDLESS_SUITE.",
+        "zh": "DSH 会话级长程记忆：可编辑的 Markdown notes、后台 curator/adviser 整理、可恢复的上下文剪枝（归档保留被剪枝原文），以及通过 ENDLESS_PROFILE/ENDLESS_SUITE 选择的冻结评测配置。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGFyaWEtaGlkZGVuPSJ0cnVlIj4KICA8cGF0aCBkPSJNNCA2LjVBMi41IDIuNSAwIDAgMSA2LjUgNEgxOXYxNC41QTEuNSAxLjUgMCAwIDEgMTcuNSAyMEg2LjVBMi41IDIuNSAwIDAgMSA0IDE3LjVaIi8+CiAgPHBhdGggZD0iTTggNHYxNiIvPgogIDxwYXRoIGQ9Ik0xMS41IDhoNCIvPgogIDxwYXRoIGQ9Ik0xMS41IDExaDQiLz4KICA8cGF0aCBkPSJNMTEuNSAxNGgyLjUiLz4KPC9zdmc+Cg==",
       "author": "Endless",
@@ -68,6 +68,16 @@
         ]
       },
       "versions": [
+        {
+          "version": "0.2.3",
+          "publishTimestamp": 1797248515,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.3"
+          }
+        },
         {
           "version": "0.2.2",
           "publishTimestamp": 1797228148,
@@ -107,8 +117,8 @@
         "zh": "Skill Router"
       },
       "description": {
-        "en": "34 authored math, physics, Lean, and research skills for DSH: router injection, usage audit, human-approved evolution proposals, and an optional read-only bridge for an externally installed math/physics skill pack.",
-        "zh": "为 DSH 提供 34 个原创数学、物理、Lean 与科研技能：路由器注入、使用审计、需人工确认的进化提案，并可选只读接入用户自行安装的数学/物理技能包。"
+        "en": "34 authored math, physics, Lean, and research skills for DSH: router injection, usage audit, human-approved evolution proposals, an optional read-only bridge for an externally installed math/physics skill pack, and optional frozen V12 evaluation profiles selected with ENDLESS_PROFILE/ENDLESS_SUITE.",
+        "zh": "为 DSH 提供 34 个原创数学、物理、Lean 与科研技能：路由器注入、使用审计、需人工确认的进化提案、可选只读接入用户自行安装的数学/物理技能包，以及通过 ENDLESS_PROFILE/ENDLESS_SUITE 选择的冻结 V12 评测配置。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgPHBhdGggZD0iTTQgN2g5TTQgMTJoNk00IDE3aDkiLz4KICA8Y2lyY2xlIGN4PSIxOCIgY3k9IjgiIHI9IjIuNCIvPgogIDxwYXRoIGQ9Ik0xOCAxMC40VjE1Ii8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNy42IiByPSIyLjQiLz4KPC9zdmc+Cg==",
       "author": "Endless",
@@ -139,6 +149,16 @@
         ]
       },
       "versions": [
+        {
+          "version": "0.4.3",
+          "publishTimestamp": 1797248466,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.3"
+          }
+        },
         {
           "version": "0.4.2",
           "publishTimestamp": 1797228221,

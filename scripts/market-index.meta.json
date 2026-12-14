@@ -34,20 +34,22 @@
       }
     }
   },
-  "defaultPublishTimestamp": 1797086388,
+  "defaultPublishTimestamp": 1797228221,
   "publishTimestamps": {
     "endless-memory@0.2.0": 1796831197,
     "endless-math-physics@0.4.0": 1796831325,
     "endless-memory@0.2.1": 1797086313,
-    "endless-math-physics@0.4.1": 1797086388
+    "endless-math-physics@0.4.1": 1797086388,
+    "endless-memory@0.2.2": 1797228148,
+    "endless-math-physics@0.4.2": 1797228221
   },
   "unlistedVersions": {},
   "plugins": [
     {
       "dir": "endless-memory",
       "title": {
-        "en": "Context Manager",
-        "zh": "Context Manager"
+        "en": "Endless Context Manager",
+        "zh": "Endless Context Manager"
       },
       "description": {
         "en": "Session-scoped long-horizon memory for DSH: editable Markdown notes, background curator and adviser passes, and reversible context pruning with recoverable archives.",
@@ -79,8 +81,8 @@
     {
       "dir": "endless-math-physics",
       "title": {
-        "en": "Math-Physics Skills",
-        "zh": "数理技能"
+        "en": "Skill Router",
+        "zh": "Skill Router"
       },
       "description": {
         "en": "34 authored math, physics, Lean, and research skills for DSH: router injection, usage audit, human-approved evolution proposals, and an optional read-only bridge for an externally installed math/physics skill pack.",

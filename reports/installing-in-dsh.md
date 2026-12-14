@@ -27,8 +27,8 @@ From a terminal (replace `web` with the profile you use; the desktop profile sho
 the Plugins page instead):
 
 ```sh
-dsh plugin --profile web add endless-memory@0.2.2
-dsh plugin --profile web add endless-math-physics@0.4.2
+dsh plugin --profile web add endless-memory@0.2.3
+dsh plugin --profile web add endless-math-physics@0.4.3
 ```
 
 Refresh DSH afterwards. If a profile does not hot-reload bundles, restart DSH once.
@@ -65,10 +65,10 @@ approval channel); without those, the agent should print the CLI commands above 
 > 1. Call `plugin_manager` with `action: "list_bundles"` and inspect the current profile. Record
 >    whether either bundle is already installed or enabled, and the running DSH version.
 > 2. Install the context manager: `plugin_manager` with `action: "install_bundle"`, `target:
->    "endless-memory@0.2.2"`. If the result reports `restart-required`, tell the user a restart is
+>    "endless-memory@0.2.3"`. If the result reports `restart-required`, tell the user a restart is
 >    needed and continue with the remaining checks only after it.
 > 3. Install the skill router: `plugin_manager` with `action: "install_bundle"`, `target:
->    "endless-math-physics@0.4.2"`.
+>    "endless-math-physics@0.4.3"`.
 > 4. Call `plugin_manager` with `action: "list_bundles"` again and confirm both bundles are present,
 >    enabled, and at the requested versions. Report the exact bundle names and versions.
 > 5. Endless Context Manager needs no separate feature switch; its background maintenance is on

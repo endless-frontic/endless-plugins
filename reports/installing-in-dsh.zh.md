@@ -26,8 +26,8 @@
 在终端中执行（把 `web` 替换为你实际使用的 profile；桌面 profile 应改为通过 Plugins 页面管理）：
 
 ```sh
-dsh plugin --profile web add endless-memory@0.2.2
-dsh plugin --profile web add endless-math-physics@0.4.2
+dsh plugin --profile web add endless-memory@0.2.3
+dsh plugin --profile web add endless-math-physics@0.4.3
 ```
 
 之后刷新 DSH。如果某个 profile 不会热重载 bundle，请重启 DSH 一次。
@@ -62,10 +62,10 @@ DSH profile 中配置的模型提供商。adviser 默认启用；按会话生效
 > 1. 调用 `plugin_manager`，传入 `action: "list_bundles"`，检查当前 profile。记录两个 bundle
 >    中是否已有已安装或已启用的，以及正在运行的 DSH 版本。
 > 2. 安装上下文管理器：调用 `plugin_manager`，传入 `action: "install_bundle"`、
->    `target: "endless-memory@0.2.2"`。如果结果报告 `restart-required`，告诉用户需要重启，
+>    `target: "endless-memory@0.2.3"`。如果结果报告 `restart-required`，告诉用户需要重启，
 >    并且只在重启后继续执行其余检查。
 > 3. 安装技能路由器：调用 `plugin_manager`，传入 `action: "install_bundle"`、
->    `target: "endless-math-physics@0.4.2"`。
+>    `target: "endless-math-physics@0.4.3"`。
 > 4. 再次调用 `plugin_manager`，传入 `action: "list_bundles"`，确认两个 bundle 都已存在、已启用，
 >    且为所请求的版本。报告确切的 bundle 名称和版本。
 > 5. Endless Context Manager 不需要单独的功能开关；bundle 启用后其后台维护即开启。告诉用户

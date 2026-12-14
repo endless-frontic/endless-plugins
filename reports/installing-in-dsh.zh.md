@@ -17,7 +17,7 @@
 1. 打开 **Plugins**，在 **Experimental plugins** 下找到 **Custom plugin indexes** 并开启。
    **Installed** 旁边会出现一个 **Discover** 标签页。
 2. 在 **Discover** 中选择 **Add index source**，粘贴
-   `https://libertywing.github.io/endless-plugins/market-index.json`，然后保存。
+   `https://endless-frontic.github.io/endless-plugins/market-index.json`，然后保存。
 3. 搜索 **Endless Context Manager** 或 **Skill Router**，打开对应条目，然后点击 **Install**。
    DSH 会自动安装该包并选中其 bundle。
 

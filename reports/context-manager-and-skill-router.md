@@ -152,9 +152,9 @@ Headline numbers from the report:
 
 - [Full technical report (PDF)](../technical-report/endless-context-manager-skill-router-2026-12.pdf)
 - [Endless Context Manager on npm](https://www.npmjs.com/package/endless-memory) ·
-  [source](https://github.com/libertywing/endless-memory)
+  [source](https://github.com/endless-frontic/endless-memory)
 - [Skill Router on npm](https://www.npmjs.com/package/endless-math-physics) ·
-  [source](https://github.com/libertywing/endless-math-physics)
-- [Market index](https://libertywing.github.io/endless-plugins/market-index.json)
+  [source](https://github.com/endless-frontic/endless-math-physics)
+- [Market index](https://endless-frontic.github.io/endless-plugins/market-index.json)
 - [Install/enable guide](installing-in-dsh.md)
 - Benchmark freeze provenance: [standalone-20261211](standalone-20261211.md)

@@ -45,9 +45,9 @@
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGFyaWEtaGlkZGVuPSJ0cnVlIj4KICA8cGF0aCBkPSJNNCA2LjVBMi41IDIuNSAwIDAgMSA2LjUgNEgxOXYxNC41QTEuNSAxLjUgMCAwIDEgMTcuNSAyMEg2LjVBMi41IDIuNSAwIDAgMSA0IDE3LjVaIi8+CiAgPHBhdGggZD0iTTggNHYxNiIvPgogIDxwYXRoIGQ9Ik0xMS41IDhoNCIvPgogIDxwYXRoIGQ9Ik0xMS41IDExaDQiLz4KICA8cGF0aCBkPSJNMTEuNSAxNGgyLjUiLz4KPC9zdmc+Cg==",
       "author": "Endless",
-      "homepage": "https://github.com/libertywing/endless-memory#readme",
+      "homepage": "https://github.com/endless-frontic/endless-memory#readme",
       "repository": {
-        "url": "https://github.com/libertywing/endless-memory"
+        "url": "https://github.com/endless-frontic/endless-memory"
       },
       "metadata": {
         "category": "memory",
@@ -112,9 +112,9 @@
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgPHBhdGggZD0iTTQgN2g5TTQgMTJoNk00IDE3aDkiLz4KICA8Y2lyY2xlIGN4PSIxOCIgY3k9IjgiIHI9IjIuNCIvPgogIDxwYXRoIGQ9Ik0xOCAxMC40VjE1Ii8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNy42IiByPSIyLjQiLz4KPC9zdmc+Cg==",
       "author": "Endless",
-      "homepage": "https://github.com/libertywing/endless-math-physics#readme",
+      "homepage": "https://github.com/endless-frontic/endless-math-physics#readme",
       "repository": {
-        "url": "https://github.com/libertywing/endless-math-physics"
+        "url": "https://github.com/endless-frontic/endless-math-physics"
       },
       "metadata": {
         "category": "skills",

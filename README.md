@@ -6,10 +6,10 @@ Shared distribution and documentation repository for the Endless plugin family.
 
 | Surface | Location |
 |---|---|
-| **Market index (DSH, format 1)** | `market-index.json` → canonical URL **https://libertywing.github.io/endless-plugins/market-index.json** |
+| **Market index (DSH, format 1)** | `market-index.json` → canonical URL **https://endless-frontic.github.io/endless-plugins/market-index.json** |
 | **Technical reports / design notes** | [`reports/`](reports/) |
-| **Endless Context Manager source** | https://github.com/libertywing/endless-memory |
-| **Skill Router source** | https://github.com/libertywing/endless-math-physics |
+| **Endless Context Manager source** | https://github.com/endless-frontic/endless-memory |
+| **Skill Router source** | https://github.com/endless-frontic/endless-math-physics |
 
 The market index is deployed to GitHub Pages by
 [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), which validates the

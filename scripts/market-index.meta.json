@@ -1,5 +1,5 @@
 {
-  "$comment": "Display and identity data for the Endless plugin market index (format 1). scripts/build-market-index.mjs merges this with each staged package's package.json (name, version, keywords, engines.dsh) and icon file into ../market-index.json. Replace every libertywing placeholder before publishing; see ../docs/PUBLISH-RUNBOOK.md step P0. The endless-math-physics description states 34 authored bundled skills plus the optional external-pack bridge; the seven license-sensitive vendor-pack cards are never advertised as bundled. publishTimestamps is append-only: add one entry per released version as name@version -> unix seconds. defaultPublishTimestamp is the placeholder used until a real publish time is known. unlistedVersions withholds a published version from the index recommendation without unpublishing it (emergency rollback); it must never include the version being released.",
+  "$comment": "Display and identity data for the Endless plugin market index (format 1). scripts/build-market-index.mjs merges this with each staged package's package.json (name, version, keywords, engines.dsh) and icon file into ../market-index.json. Replace every endless-frontic placeholder before publishing; see ../docs/PUBLISH-RUNBOOK.md step P0. The endless-math-physics description states 34 authored bundled skills plus the optional external-pack bridge; the seven license-sensitive vendor-pack cards are never advertised as bundled. publishTimestamps is append-only: add one entry per released version as name@version -> unix seconds. defaultPublishTimestamp is the placeholder used until a real publish time is known. unlistedVersions withholds a published version from the index recommendation without unpublishing it (emergency rollback); it must never include the version being released.",
   "index": {
     "title": {
       "en": "Endless Plugins",
@@ -56,9 +56,9 @@
         "zh": "DSH 会话级长程记忆：可编辑的 Markdown notes、后台 curator/adviser 整理，以及可恢复的上下文剪枝（归档保留被剪枝原文）。"
       },
       "author": "Endless",
-      "homepage": "https://github.com/libertywing/endless-memory#readme",
+      "homepage": "https://github.com/endless-frontic/endless-memory#readme",
       "repository": {
-        "url": "https://github.com/libertywing/endless-memory"
+        "url": "https://github.com/endless-frontic/endless-memory"
       },
       "iconFile": "icon.svg",
       "metadata": {
@@ -89,9 +89,9 @@
         "zh": "为 DSH 提供 34 个原创数学、物理、Lean 与科研技能：路由器注入、使用审计、需人工确认的进化提案，并可选只读接入用户自行安装的数学/物理技能包。"
       },
       "author": "Endless",
-      "homepage": "https://github.com/libertywing/endless-math-physics#readme",
+      "homepage": "https://github.com/endless-frontic/endless-math-physics#readme",
       "repository": {
-        "url": "https://github.com/libertywing/endless-math-physics"
+        "url": "https://github.com/endless-frontic/endless-math-physics"
       },
       "iconFile": "icon.svg",
       "metadata": {

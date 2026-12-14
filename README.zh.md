@@ -6,10 +6,10 @@ Endless 插件系列共享的分发与文档仓库。
 
 | 入口 | 位置 |
 |---|---|
-| **市场索引（DSH，格式 1）** | `market-index.json` → 规范 URL **https://libertywing.github.io/endless-plugins/market-index.json** |
+| **市场索引（DSH，格式 1）** | `market-index.json` → 规范 URL **https://endless-frontic.github.io/endless-plugins/market-index.json** |
 | **技术报告 / 设计说明** | [`reports/`](reports/) |
-| **Endless Context Manager 源码** | https://github.com/libertywing/endless-memory |
-| **Skill Router 源码** | https://github.com/libertywing/endless-math-physics |
+| **Endless Context Manager 源码** | https://github.com/endless-frontic/endless-memory |
+| **Skill Router 源码** | https://github.com/endless-frontic/endless-math-physics |
 
 市场索引由 [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) 部署到 GitHub Pages，
 该工作流会在部署前校验索引。DSH 会拒绝带有重定向、查询参数或片段（fragment）的索引 URL，

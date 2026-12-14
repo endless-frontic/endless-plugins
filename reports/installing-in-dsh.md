@@ -17,7 +17,7 @@ DSH `0.2.1-rc.5` or later in the `0.2` line and Node.js `24.9+`.
 1. Open **Plugins**, find **Custom plugin indexes** under **Experimental plugins**, and switch it on.
    A **Discover** tab appears next to **Installed**.
 2. In **Discover**, choose **Add index source**, paste
-   `https://libertywing.github.io/endless-plugins/market-index.json`, and save.
+   `https://endless-frontic.github.io/endless-plugins/market-index.json`, and save.
 3. Search for **Endless Context Manager** or **Skill Router**, open the entry, and click **Install**.
    DSH installs the package and selects its bundle automatically.
 

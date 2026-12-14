@@ -59,16 +59,18 @@ to check before submission.
   when the next step is clear, search card descriptions, and call the `skill` tool to load a
   selected procedure. It can revisit the choice when the user changes the request or a new
   subproblem appears.
-- The **general library has 41 cards**, including the router. The **public package includes 34
-  cards**, with seven available separately through the optional external pack; the public router is
-  named `endless-skill-router`.
+- Table 1 groups **42 cards** by category, including the dedicated `prl-bench-researcher` card
+  under Physics. The **general library has 41 cards**, including the router. The **public package
+  includes 34 cards**, with seven available separately through the optional external pack; the
+  public router is named `endless-skill-router`. The dedicated PRL card is not part of the public
+  package.
 - **Router refinement.** Failed runs informed which instructions to revise. An earlier router asked
   the agent to load `claim-falsification` for proof tasks, but load logs showed the agent often never
   opened the card. Three checks were moved into the initial routing instructions: state the negation
   of the claim, test candidate counterexamples against every hypothesis, and identify any gap left in
   the proof.
-- **PRL-Bench card.** Table 1 also lists the dedicated `prl-bench-researcher` card used on PRL-Bench;
-  both skill configurations preload it on that benchmark.
+- **PRL-Bench card.** Table 1 includes the dedicated `prl-bench-researcher` card under Physics; both
+  skill configurations preload it on PRL-Bench.
 
 ## Evaluation setup
 
@@ -137,9 +139,10 @@ Headline numbers from the report:
 
 - The evaluation used a fixed harness and the task-specific verifiers/judges described above; it is
   not an official leaderboard.
-- The **skill evaluation used 41 cards**, while the public package bundles **34 cards plus an
-  optional external pack** of the remaining seven; the skill configurations also preload
-  `prl-bench-researcher` on PRL-Bench. Public scores may differ.
+- The **skill evaluation used a 41-card general library plus the dedicated `prl-bench-researcher`
+  card** preloaded on PRL-Bench; the public package bundles **34 cards plus an optional external
+  pack** of the remaining seven general cards, and does not include the dedicated PRL card. Public
+  scores may differ.
 - The **memory evaluation used the internal 0.1-line bundle**, not the published public line; the
   public package should not be assumed score-equivalent to the evaluated artifact.
 - The reported Ours-Mem & Skill TCSExam score covers 17 of the 20 tasks; graded-task coverage for

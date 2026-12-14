@@ -22,20 +22,25 @@ directory (`market-index.json` + `scripts/`); copy those files here for each rel
 1. Enable the optional **Plugin market** bundle
    (`@deepseek-ai/dsh-experimental-plugin-market-bundle`) in the Plugins page.
 2. Open **Plugins → Discover**, add the index URL above, and search for
-   **Endless Memory** or **Endless Math-Physics**.
+   **Context Manager** or **Math-Physics Skills / 数理技能**.
 3. Install the bundle and enable its switch (the skill bundle defaults to off).
 
 Direct install without the index:
 
 ```sh
-dsh plugin --profile web add endless-memory@0.2.0
-dsh plugin --profile web add endless-math-physics@0.4.0
+dsh plugin --profile web add endless-memory@0.2.1
+dsh plugin --profile web add endless-math-physics@0.4.1
 ```
+
+Full instructions, including copy-paste guidance for DSH agents:
+[reports/installing-in-dsh.md](reports/installing-in-dsh.md).
 
 ## Reports
 
 - [Technical reports index](reports/README.md)
 - [Report template](reports/TEMPLATE.md)
+- [Installing and enabling in DSH](reports/installing-in-dsh.md) — human steps and an agent prompt
+- [Context Manager and Math-Physics Skills: function and measured effects](reports/context-manager-and-skill-router.md)
 
 ## License
 

@@ -2,8 +2,7 @@
 
 [English](installing-in-dsh.md) | 中文
 
-两个插件都是发布在 npm 上并列入 Endless 市场索引的 DSH bundle。它们要求 `0.2` 系列中
-`0.2.1-rc.5` 或更高版本的 DSH，以及 Node.js `24.9+`。
+两个插件都是发布在 npm 上并列入 Endless 市场索引的 DSH bundle。它们要求 `0.2` 系列中 `0.2.1-rc.5` 或更高版本、或 `0.3` 系列中 `0.3.0-rc.1` 或更高版本的 DSH，以及 Node.js `24.9+`。
 
 | 插件 | npm 包 | 显示名称 |
 |---|---|---|
@@ -26,8 +25,8 @@
 在终端中执行（把 `web` 替换为你实际使用的 profile；桌面 profile 应改为通过 Plugins 页面管理）：
 
 ```sh
-dsh plugin --profile web add endless-memory@0.2.3
-dsh plugin --profile web add endless-math-physics@0.4.3
+dsh plugin --profile web add endless-memory@0.2.4
+dsh plugin --profile web add endless-math-physics@0.4.4
 ```
 
 之后刷新 DSH。如果某个 profile 不会热重载 bundle，请重启 DSH 一次。
@@ -62,10 +61,10 @@ DSH profile 中配置的模型提供商。adviser 默认启用；按会话生效
 > 1. 调用 `plugin_manager`，传入 `action: "list_bundles"`，检查当前 profile。记录两个 bundle
 >    中是否已有已安装或已启用的，以及正在运行的 DSH 版本。
 > 2. 安装上下文管理器：调用 `plugin_manager`，传入 `action: "install_bundle"`、
->    `target: "endless-memory@0.2.3"`。如果结果报告 `restart-required`，告诉用户需要重启，
+>    `target: "endless-memory@0.2.4"`。如果结果报告 `restart-required`，告诉用户需要重启，
 >    并且只在重启后继续执行其余检查。
 > 3. 安装技能路由器：调用 `plugin_manager`，传入 `action: "install_bundle"`、
->    `target: "endless-math-physics@0.4.3"`。
+>    `target: "endless-math-physics@0.4.4"`。
 > 4. 再次调用 `plugin_manager`，传入 `action: "list_bundles"`，确认两个 bundle 都已存在、已启用，
 >    且为所请求的版本。报告确切的 bundle 名称和版本。
 > 5. Endless Context Manager 不需要单独的功能开关；bundle 启用后其后台维护即开启。告诉用户
@@ -78,7 +77,7 @@ DSH profile 中配置的模型提供商。adviser 默认启用；按会话生效
 >    结果，以及剩余的手动步骤（技能开关，如有）。
 >
 > 护栏：不要授予版本豁免，也不要覆盖 DSH 的兼容性限制；如果某次安装因不兼容被拒绝，停止并
-> 报告未满足的要求（`engines.dsh` 的范围是 `>=0.2.1-rc.5 <0.3`）。如果 profile 由应用管理，
+> 报告未满足的要求（`engines.dsh` 的范围是 `>=0.2.1-rc.5 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0`）。如果 profile 由应用管理，
 > 不要从 CLI 安装到桌面 profile。不要声称经过 DeepSeek 官方审查或认可。
 
 同一流程的供人阅读版本见上文各节；插件做什么以及实测效果见

@@ -154,6 +154,7 @@ Headline numbers from the report:
 ## Links
 
 - [Full technical report (PDF)](../technical-report/endless-context-manager-skill-router-2026-12.pdf)
+- [arXiv:2612.22220](https://arxiv.org/abs/2612.22220) — paper version of the report
 - [Endless Context Manager on npm](https://www.npmjs.com/package/endless-memory) ·
   [source](https://github.com/endless-frontic/endless-memory)
 - [Skill Router on npm](https://www.npmjs.com/package/endless-math-physics) ·

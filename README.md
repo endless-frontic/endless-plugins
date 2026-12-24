@@ -30,8 +30,8 @@ directory (`market-index.json` + `scripts/`); copy those files here for each rel
 Direct install without the index:
 
 ```sh
-dsh plugin --profile web add endless-memory@0.2.3
-dsh plugin --profile web add endless-math-physics@0.4.3
+dsh plugin --profile web add endless-memory@0.2.4
+dsh plugin --profile web add endless-math-physics@0.4.4
 ```
 
 ## Install via a DSH agent (copy-paste prompts)
@@ -43,13 +43,13 @@ the agent has no `plugin_manager` tool, it should give you the direct install co
 **Endless Context Manager (memory):**
 
 ```text
-Install and enable Endless Context Manager (npm package endless-memory@0.2.3) in my current DSH profile. Use the plugin_manager tool: call action "list_bundles" first, then action "install_bundle" with target "endless-memory@0.2.3", then call "list_bundles" again and confirm the bundle is installed, enabled, and at version 0.2.3. It runs automatically once installed; tell me I can verify with /contextmanager status and pause it for a session with /contextmanager off. Report the result, version, and any restart-required warning. Do not grant version exemptions or switch profiles; if it reports an incompatibility, stop and report the engines.dsh requirement (>=0.2.1-rc.5 <0.3).
+Install and enable Endless Context Manager (npm package endless-memory@0.2.4) in my current DSH profile. Use the plugin_manager tool: call action "list_bundles" first, then action "install_bundle" with target "endless-memory@0.2.4", then call "list_bundles" again and confirm the bundle is installed, enabled, and at version 0.2.4. It runs automatically once installed; tell me I can verify with /contextmanager status and pause it for a session with /contextmanager off. Report the result, version, and any restart-required warning. Do not grant version exemptions or switch profiles; if it reports an incompatibility, stop and report the engines.dsh requirement (>=0.2.1-rc.5 <0.3).
 ```
 
 **Skill Router (skill):**
 
 ```text
-Install and enable Skill Router (npm package endless-math-physics@0.4.3) in my current DSH profile. Use the plugin_manager tool: call action "list_bundles" first, then action "install_bundle" with target "endless-math-physics@0.4.3", then call "list_bundles" again and confirm the bundle is installed, enabled, and at version 0.4.3. Its Self-organizing skill switch is off by default: ask me to turn it on under Endless skills → Self-organizing skill, or set enabled: true on the endless-math-physics-skill row if you can. Report the result, version, switch state, and any restart-required warning. Do not grant version exemptions or switch profiles; if it reports an incompatibility, stop and report the engines.dsh requirement (>=0.2.1-rc.5 <0.3).
+Install and enable Skill Router (npm package endless-math-physics@0.4.4) in my current DSH profile. Use the plugin_manager tool: call action "list_bundles" first, then action "install_bundle" with target "endless-math-physics@0.4.4", then call "list_bundles" again and confirm the bundle is installed, enabled, and at version 0.4.4. Its Self-organizing skill switch is off by default: ask me to turn it on under Endless skills → Self-organizing skill, or set enabled: true on the endless-math-physics-skill row if you can. Report the result, version, switch state, and any restart-required warning. Do not grant version exemptions or switch profiles; if it reports an incompatibility, stop and report the engines.dsh requirement (>=0.2.1-rc.5 <0.3).
 ```
 
 Full instructions, including copy-paste guidance for DSH agents:
@@ -58,6 +58,7 @@ Full instructions, including copy-paste guidance for DSH agents:
 ## Reports
 
 - [Full technical report (PDF)](technical-report/endless-context-manager-skill-router-2026-12.pdf)
+- [arXiv:2612.22220](https://arxiv.org/abs/2612.22220) — paper version of the technical report
 - [Technical reports index](reports/README.md)
 - [Report template](reports/TEMPLATE.md)
 - [Installing and enabling in DSH](reports/installing-in-dsh.md) — human steps and an agent prompt

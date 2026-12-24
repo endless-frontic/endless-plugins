@@ -16,7 +16,7 @@ maintainer/reviewer checking the design, privacy boundary, and limitations.
 | [`context-manager-and-skill-router.md`](context-manager-and-skill-router.md) | User-facing excerpt of the December 2026 technical report: what Endless Context Manager and Skill Router do, measured scores/cost, and caveats | published |
 | [`installing-in-dsh.md`](installing-in-dsh.md) | Install/enable guide for humans plus a copy-paste prompt for a DSH agent to install and enable both plugins | published |
 
-Full technical report: [PDF](../technical-report/endless-context-manager-skill-router-2026-12.pdf).
+Full technical report: [PDF](../technical-report/endless-context-manager-skill-router-2026-12.pdf) · [arXiv:2612.22220](https://arxiv.org/abs/2612.22220).
 
 Rules for reports in this repository:
 

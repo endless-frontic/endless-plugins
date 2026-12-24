@@ -42,10 +42,10 @@ const DEFAULT_PUBLISH_DIR = resolve(SCRIPT_DIR, '..')
 const DEFAULT_RELEASE_ROOT = resolve(SCRIPT_DIR, '..', '..')
 
 /** DSH runtime versions this release promises to support; kept in sync with docs/VERSIONING.md. */
-const RECOMMENDED_DSH_RANGE = '>=0.2.1-rc.5 <0.3'
+const RECOMMENDED_DSH_RANGE = '>=0.2.1-rc.5 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0'
 const COMPATIBILITY_MATRIX = {
-  accepted: ['0.2.1-rc.5', '0.2.1', '0.2.2-rc.1', '0.2.2-rc.5', '0.2.2', '0.2.3-rc.1'],
-  rejected: ['0.1.9', '0.2.0', '0.2.1-rc.4', '0.3.0-rc.1', '0.3.0', '0.3.1'],
+  accepted: ['0.2.1-rc.5', '0.2.1', '0.2.2-rc.1', '0.2.2-rc.5', '0.2.2', '0.2.3-rc.1', '0.3.0-rc.1', '0.3.0-rc.5', '0.3.0', '0.3.1'],
+  rejected: ['0.1.9', '0.2.0', '0.2.1-rc.4', '0.4.0-alpha.1', '0.4.0'],
 }
 
 /** Staged packages this release publishes. `dir` is also the expected npm package name. */
@@ -371,7 +371,7 @@ function validateRange(area, check, range) {
       + ` and reject ${COMPATIBILITY_MATRIX.rejected.join(', ')}; unexpectedly rejects [${wrongAccepted.join(', ')}] and accepts [${wrongRejected.join(', ')}]`)
     return true
   }
-  pass(area, check, `${range} accepts the documented 0.2.x matrix and rejects 0.1.x / 0.3.x (includePrerelease semantics)`)
+  pass(area, check, `${range} accepts the documented 0.2.x/0.3.x matrix and rejects 0.1.x / 0.4.x (includePrerelease semantics)`)
   return true
 }
 

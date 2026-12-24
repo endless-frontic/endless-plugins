@@ -34,7 +34,7 @@
       }
     }
   },
-  "defaultPublishTimestamp": 1797248515,
+  "defaultPublishTimestamp": 1798102116,
   "publishTimestamps": {
     "endless-memory@0.2.0": 1796831197,
     "endless-math-physics@0.4.0": 1796831325,
@@ -43,7 +43,9 @@
     "endless-memory@0.2.2": 1797228148,
     "endless-math-physics@0.4.2": 1797228221,
     "endless-memory@0.2.3": 1797248515,
-    "endless-math-physics@0.4.3": 1797248466
+    "endless-math-physics@0.4.3": 1797248466,
+    "endless-memory@0.2.4": 1798101894,
+    "endless-math-physics@0.4.4": 1798102116
   },
   "unlistedVersions": {},
   "plugins": [
@@ -76,7 +78,10 @@
           "context",
           "long-horizon",
           "notes",
-          "pruning"
+          "pruning",
+          "context-manager",
+          "context-pruning",
+          "compaction"
         ]
       }
     },
@@ -112,7 +117,10 @@
           "lean",
           "research",
           "self-organizing",
-          "external-pack"
+          "external-pack",
+          "skill-router",
+          "agent-skills",
+          "long-horizon"
         ]
       }
     }

@@ -34,7 +34,7 @@
       }
     }
   },
-  "defaultPublishTimestamp": 1798102116,
+  "defaultPublishTimestamp": 1798777017,
   "publishTimestamps": {
     "endless-memory@0.2.0": 1796831197,
     "endless-math-physics@0.4.0": 1796831325,
@@ -45,7 +45,9 @@
     "endless-memory@0.2.3": 1797248515,
     "endless-math-physics@0.4.3": 1797248466,
     "endless-memory@0.2.4": 1798101894,
-    "endless-math-physics@0.4.4": 1798102116
+    "endless-math-physics@0.4.4": 1798102116,
+    "endless-memory@0.2.5": 1798776905,
+    "endless-math-physics@0.4.5": 1798777017
   },
   "unlistedVersions": {},
   "plugins": [

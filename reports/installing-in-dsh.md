@@ -3,7 +3,7 @@
 English | [中文](installing-in-dsh.zh.md)
 
 Both plugins are DSH bundles published on npm and listed in the Endless market index. They require
-DSH `0.2.1-rc.5` or later in the `0.2` line, or `0.3.0-rc.1` or later in the `0.3` line, and Node.js `24.9+`.
+DSH `0.2.1-rc.5` or later in the `0.2` line, `0.3.0-rc.1` or later in the `0.3` line, or `0.4.0-rc.2` or later in the `0.4` line, and Node.js `24.9+`.
 
 | Plugin | npm package | Display name |
 |---|---|---|
@@ -27,8 +27,8 @@ From a terminal (replace `web` with the profile you use; the desktop profile sho
 the Plugins page instead):
 
 ```sh
-dsh plugin --profile web add endless-memory@0.2.4
-dsh plugin --profile web add endless-math-physics@0.4.4
+dsh plugin --profile web add endless-memory@0.2.5
+dsh plugin --profile web add endless-math-physics@0.4.5
 ```
 
 Refresh DSH afterwards. If a profile does not hot-reload bundles, restart DSH once.
@@ -65,10 +65,10 @@ approval channel); without those, the agent should print the CLI commands above 
 > 1. Call `plugin_manager` with `action: "list_bundles"` and inspect the current profile. Record
 >    whether either bundle is already installed or enabled, and the running DSH version.
 > 2. Install the context manager: `plugin_manager` with `action: "install_bundle"`, `target:
->    "endless-memory@0.2.4"`. If the result reports `restart-required`, tell the user a restart is
+>    "endless-memory@0.2.5"`. If the result reports `restart-required`, tell the user a restart is
 >    needed and continue with the remaining checks only after it.
 > 3. Install the skill router: `plugin_manager` with `action: "install_bundle"`, `target:
->    "endless-math-physics@0.4.4"`.
+>    "endless-math-physics@0.4.5"`.
 > 4. Call `plugin_manager` with `action: "list_bundles"` again and confirm both bundles are present,
 >    enabled, and at the requested versions. Report the exact bundle names and versions.
 > 5. Endless Context Manager needs no separate feature switch; its background maintenance is on
@@ -84,7 +84,7 @@ approval channel); without those, the agent should print the CLI commands above 
 >
 > Guardrails: do not grant version exemptions or override DSH compatibility; if an install is
 > rejected as incompatible, stop and report the unmet requirement (the `engines.dsh` range is
-> `>=0.2.1-rc.5 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0`). Do not install into the desktop profile from the CLI if the profile is
+> `>=0.2.1-rc.5 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0 || >=0.4.0-rc.2 <0.5.0-0`). Do not install into the desktop profile from the CLI if the profile is
 > app-managed. Do not claim official DeepSeek review or endorsement.
 
 For a human-readable version of the same flow, see the sections above; for what the plugins do and
